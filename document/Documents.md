@@ -1,1 +1,1 @@
-[About PSDETCH](about-psdetch)
+[About PSDETCH - the motivation](about-psdetch)
