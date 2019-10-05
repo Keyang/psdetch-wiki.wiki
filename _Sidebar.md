@@ -1,3 +1,3 @@
 # Quick Start
-
-[About PSDETCH - The Motivation](document/about-psdetch.md)
+[HOME](HOME)
+[About PSDETCH - The Motivation](document/about-psdetch)
