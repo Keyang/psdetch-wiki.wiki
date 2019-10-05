@@ -1,4 +1,4 @@
 # Quick Start
-[HOME](/)
+[HOME](HOME)
 
 [About PSDETCH - The Motivation](About-PSDETCH)
