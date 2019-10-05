@@ -2,9 +2,13 @@ PSDETCH is a free yet powerful online tool that opens design files such as PSD, 
 
 **No registration is required.** Simply open [PSDETCH Studio](https://studio.psdetch.com) in browser. 
 
-# Useful Links
+# Quick Links
 
+* [HOME](HOME)
+* [Documents](Documents)
+* [Blog](blog)
 * [New Feature Request](https://github.com/Keyang/psdetch-wiki/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=)
 * [Bug Report](https://github.com/Keyang/psdetch-wiki/issues/new?assignees=&labels=bug&template=bug_report.md&title=)
+
 
 
